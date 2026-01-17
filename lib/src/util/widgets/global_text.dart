@@ -5,6 +5,7 @@ import '../../theme/app_typography.dart';
 class AppText extends StatelessWidget {
   final String text;
   final TextStyle? style;
+
   final TextAlign? textAlign;
   final int? maxLines;
 
