@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:tutotmap/src/feature/auth/onboarding/onboarding_select/card_widget.dart';
 import 'package:tutotmap/src/feature/auth/onboarding/onboarding_select/data/model/onboarding_select_data.dart';
+import 'package:tutotmap/src/feature/auth/role_mentor/sigin/pages/sign_in_phone_page.dart';
 
 class OnboardingSelectRole extends StatelessWidget {
   const OnboardingSelectRole({super.key});
@@ -101,7 +102,14 @@ class OnboardingSelectRole extends StatelessWidget {
                         ),
                       ),
                       GestureDetector(
-                        onTap: () {},
+                        onTap: (
+                          
+                        ) {
+                          Navigator.push(
+  context,
+  MaterialPageRoute(builder: (context) => SignInPhonePage()),
+);
+                        },
                         child: Text.rich(
                           TextSpan(
                             text: 'Hesabınız var?',

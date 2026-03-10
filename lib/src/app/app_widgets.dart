@@ -12,7 +12,7 @@ class AppInit extends StatelessWidget {
       
       debugShowCheckedModeBanner: false,
 
-      initialRoute: 'qeydiyat' ,
+      initialRoute: '/' ,
      routes: {
       '/ ':(context)=>SplashScreen(),
       'qeydiyat':(context)=>SignInPhonePage()
