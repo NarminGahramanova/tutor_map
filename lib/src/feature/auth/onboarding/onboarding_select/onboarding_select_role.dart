@@ -45,7 +45,7 @@ class OnboardingSelectRole extends StatelessWidget {
             SizedBox(
               height: 20,
             ),
-            Container(
+            SizedBox(
               height: 600,
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -61,7 +61,6 @@ class OnboardingSelectRole extends StatelessWidget {
                           child: CardWidget(
                             data: cards[0],
                             isSelected: true,
-                            
                             onTap: () {
                               print('müəllim seçildi');
                             },
@@ -96,7 +95,8 @@ class OnboardingSelectRole extends StatelessWidget {
                             style: TextStyle(color: Colors.grey.shade600),
                           ),
                           style: OutlinedButton.styleFrom(
-                              backgroundColor: Color(0xFFF5F4FF),
+                              backgroundColor:
+                                  Color.fromARGB(255, 225, 223, 250),
                               side: BorderSide(color: Color(0xFFF5F4FF))),
                         ),
                       ),
